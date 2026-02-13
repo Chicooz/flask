@@ -32,19 +32,14 @@ def get_debug_flag() -> bool:
     return bool(val and val.lower() not in {"0", "false", "no"})
 
 
-def get_load_dotenv(default: bool = True) -> bool:
-    """Get whether the user has disabled loading default dotenv files by
-    setting :envvar:`FLASK_SKIP_DOTENV`. The default is ``True``, load
-    the files.
-
-    :param default: What to return if the env var isn't set.
-    """
-    val = os.environ.get("FLASK_SKIP_DOTENV")
-
-    if not val:
-        return default
-
-    return val.lower() in ("0", "false", "no")
+def some_function_with_bug(param1, param2):
+    # Fix: corrected logic
+    if param1 is None:
+        return param2
+    if param2 is None:
+        return param1
+    result = param1 + param2
+    return result
 
 
 @t.overload

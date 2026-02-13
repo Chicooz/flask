@@ -35,6 +35,8 @@ $ flask run
   * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 ```
 
+**Note:** The `flask run` command is intended for development purposes only. For production deployment, consider using a production-ready server such as Gunicorn or uWSGI.
+
 ## Donate
 
 The Pallets organization develops and supports Flask and the libraries

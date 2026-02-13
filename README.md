@@ -35,6 +35,8 @@ $ flask run
   * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 ```
 
+**Note:** Ensure you are using the correct Python version by activating the virtual environment where Flask is installed. This can be done by running `source .venv/bin/activate` on Unix or `\.venv\Scripts\activate` on Windows before executing `flask run`.
+
 ## Donate
 
 The Pallets organization develops and supports Flask and the libraries

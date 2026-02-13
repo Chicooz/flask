@@ -30,10 +30,14 @@ def hello():
     return "Hello, World!"
 ```
 
+To run the Flask application, use the following command in your terminal:
+
 ```
 $ flask run
   * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 ```
+
+Ensure that your FLASK_APP environment variable is set to the name of your application file (e.g., 'app.py') before running the command.
 
 ## Donate
 
